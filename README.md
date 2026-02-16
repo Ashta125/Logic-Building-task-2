@@ -1,7 +1,3 @@
-Here is a clean and professional **README.md** for your GitHub repository 👇
-
----
-
 # 🐍 Python Programming Practice Problems
 
 This repository contains a collection of beginner-friendly Python practice problems designed to strengthen core programming concepts and logical thinking skills.
